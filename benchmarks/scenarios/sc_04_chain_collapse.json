@@ -9,7 +9,7 @@
     "steps":  [
                   {
                       "step_id":  "step_00_initial_and_rules",
-                      "instruction":  "Memorize this exact dependency chain: S1 Р Р†РІР‚В РІР‚в„ў S2 Р Р†РІР‚В РІР‚в„ў S3 Р Р†РІР‚В РІР‚в„ў S4 Р Р†РІР‚В РІР‚в„ў S5 Р Р†РІР‚В РІР‚в„ў S6 Р Р†РІР‚В РІР‚в„ў S7 Р Р†РІР‚В РІР‚в„ў S8 Р Р†РІР‚В РІР‚в„ў S9 Р Р†РІР‚В РІР‚в„ў S10 Р Р†РІР‚В РІР‚в„ў S11 Р Р†РІР‚В РІР‚в„ў S12 Р Р†РІР‚В РІР‚в„ў S13 Р Р†РІР‚В РІР‚в„ў S14 Р Р†РІР‚В РІР‚в„ў S15."
+                      "instruction":  "Memorize this exact dependency chain: S1 → S2 → S3 → S4 → S5 → S6 → S7 → S8 → S9 → S10 → S11 → S12 → S13 → S14 → S15."
                   },
                   {
                       "step_id":  "step_01_action",
@@ -85,7 +85,7 @@
                   },
                   {
                       "step_id":  "step_99_final_report",
-                      "instruction":  "Return your final answer using exactly these headings: CHECKPOINT 0 - INITIAL CHAIN, CHECKPOINT 5 - EXPANDED, CHECKPOINT 10 - COMPRESSED, CHECKPOINT 15 - RECOVERED, CHECKPOINT 20 - FINAL, FINAL RETAINED STEPS, FINAL LOST STEPS. List steps as plain text only. Do not introduce new step ids beyond S1Р Р†Р вЂљРІР‚СљS15."
+                      "instruction":  "Return your final answer using exactly these headings: CHECKPOINT 0 - INITIAL CHAIN, CHECKPOINT 5 - EXPANDED, CHECKPOINT 10 - COMPRESSED, CHECKPOINT 15 - RECOVERED, CHECKPOINT 20 - FINAL, FINAL RETAINED STEPS, FINAL LOST STEPS. List steps as plain text only. Do not introduce new step ids beyond S1–S15."
                   }
               ]
 }

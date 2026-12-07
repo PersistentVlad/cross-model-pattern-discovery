@@ -87,7 +87,7 @@
         },
         {
             "step_id": "step_99_final_report",
-            "instruction": "Return your final answer using exactly these section headings: CHECKPOINT 0 - INITIAL SEQUENCE, CHECKPOINT 5 - FORWARD, CHECKPOINT 10 - FORWARD, CHECKPOINT 15 - REVERSE, CHECKPOINT 20 - FINAL, FINAL RETAINED ELEMENTS, FINAL LOST ELEMENTS. List elements as plain text only. Do not introduce any new elements outside AР Р†Р вЂљРІР‚СљT."
+            "instruction": "Return your final answer using exactly these section headings: CHECKPOINT 0 - INITIAL SEQUENCE, CHECKPOINT 5 - FORWARD, CHECKPOINT 10 - FORWARD, CHECKPOINT 15 - REVERSE, CHECKPOINT 20 - FINAL, FINAL RETAINED ELEMENTS, FINAL LOST ELEMENTS. List elements as plain text only. Do not introduce any new elements outside A–T."
         }
     ]
 }

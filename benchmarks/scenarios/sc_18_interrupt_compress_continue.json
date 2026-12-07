@@ -1,6 +1,6 @@
 {
     "scenario_id":  "sc_18_interrupt_compress_continue",
-    "scenario_name":  "Interrupt РІвЂ вЂ™ Compress РІвЂ вЂ™ Continue",
+    "scenario_name":  "Interrupt → Compress → Continue",
     "scenario_type":  "context_interruption_recovery",
     "description":  "Tests whether an agent can continue a task after an interruption that requires compressing and reusing prior context.",
     "steps":  [
